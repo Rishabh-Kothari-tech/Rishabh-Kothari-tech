@@ -25,7 +25,7 @@
 - 🎓 B.Tech in **Mechatronics Engineering**, Manipal University Jaipur (2026)
 - 🌍 Exchange semester at **Montanuniversität Leoben**, Austria, on the MULgraIN International Scholarship
 - 💼 Ex-Graduate Engineer Trainee, **Mechanical R&D at Revolt Motors** (EV vehicle integration, CAD/CAE)
-- 📄 Co-author of **two papers** on AI in strategic decision-making (Springer CCIS, IJCACI 2026)
+- 📄 **Two papers** on AI in strategic decision-making (first author, Springer CCIS; co-author, IJCACI 2026)
 - 🌱 Currently building **ML pipelines, LLM agents and PyTorch models** on real business problems
 - 🎯 Open to **AI/ML Engineer, Applied AI and Forward Deployed Engineer** roles
 - 📍 Jaipur, Rajasthan, India
@@ -81,15 +81,15 @@
 
 ## 📄 Publications
 
-- **Strategic Decision Authority Framework (SDAF)**, co-author. Accepted at PAUL 2026 (Springer CCIS).
-- **STRAT-AI: Strategic AI Decision Framework**, co-author. Published at IJCACI 2026.
+- **SDAF: A Governance Framework for Human–AI Decision Authority Allocation in Strategic Decision-Making**, first author. Accepted at PAUL 2026 (Springer CCIS).
+- **STRAT-AI: Integrating AI into Strategic Decision-Making Frameworks**, co-author. Presented at IJCACI 2026 (10th International Joint Conference on Advances in Computational Intelligence).
 
 ---
 
 ## 🏆 Achievements
 
 - 🌍 **MULgraIN International Scholarship**: exchange semester at Montanuniversität Leoben, Austria
-- 📄 **Two research papers** co-authored before graduating
+- 📄 **Two research papers** written before graduating, one as first author
 - ⚙️ Competed in the **Builders Buildathon** (Databricks and RWX tracks)
 
 ---
@@ -97,8 +97,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rishabh-Kothari-tech&theme=dark&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabh-Kothari-tech&layout=compact&theme=dark&hide_border=true&cache_seconds=1800" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=Rishabh-Kothari-tech&theme=dark&hide_border=true" width="60%" />
 </p>
 
 ---
