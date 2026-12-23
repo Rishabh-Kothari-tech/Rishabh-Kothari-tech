@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 41" width="122" height="41" role="img" aria-labelledby="t d">
+  <title id="t">Email me</title>
+  <desc id="d">Email me</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    
+  </style>
+  
+    <rect x="0.75" y="0.75" width="120.5" height="39.5" rx="8" fill="#161F28" stroke="#2D3E4E" stroke-width="1.2"/>
+    <rect x="14.5" y="15.5" width="14" height="10.5" rx="2" fill="none" stroke="#E2E8F0" stroke-width="1.6"/><path d="M15.2 16.5l6.3 4.8 6.3-4.8" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="38" y="25.5" fill="#E2E8F0" font-size="13.5" font-weight="600">Email me</text>
+  
+</svg>

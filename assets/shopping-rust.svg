@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="t d">
+  <title id="t">Shopping Sessions Pipeline</title>
+  <desc id="d">Multi-threaded event sessioniser built for the Builders Buildathon Databricks track. 1M events in 0.736 s · 32 shards</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    
+          @keyframes slideBar { 0%,100%{transform:scaleX(0.86);transform-origin:left} 50%{transform:scaleX(1);transform-origin:left} }
+          .lane-0{animation:slideBar 2.1s ease-in-out infinite}
+          .lane-1{animation:slideBar 1.8s ease-in-out 0.2s infinite}
+          .lane-2{animation:slideBar 2.4s ease-in-out 0.4s infinite}
+          .lane-3{animation:slideBar 1.9s ease-in-out 0.1s infinite}
+          .lane-4{animation:slideBar 2.2s ease-in-out 0.3s infinite}
+        
+  </style>
+  
+    <rect x="0.5" y="0.5" width="839" height="239" rx="14" fill="#0E141B" stroke="#243240"/>
+    <text x="34" y="44" fill="#2DD4BF" font-size="11" font-weight="600" class="mono">Rust · Rayon · mmap · Parquet</text>
+    <text x="34" y="78" fill="#F1F5F9" font-size="26" font-weight="700" letter-spacing="-0.02em">Shopping Sessions Pipeline</text>
+    <text x="34" y="108" fill="#94A3B8" font-size="14">Multi-threaded event sessioniser built for the</text>
+    <text x="34" y="129" fill="#94A3B8" font-size="14">Builders</text>
+    <line x1="34" y1="184" x2="458" y2="184" stroke="#243240" stroke-width="1"/>
+    <text x="34" y="208" fill="#F1F5F9" font-size="12" font-weight="600" class="mono">1M events in 0.736 s · 32 shards</text>
+    <text x="458" y="208" fill="#94A3B8" font-size="11" text-anchor="end" class="mono">Rust</text>
+    
+          <rect x="492" y="20" width="328" height="200" rx="10" fill="#141C24" stroke="#243240"/>
+          <text x="518" y="46" fill="#94A3B8" font-size="9" class="mono">MMAP → 32 RAYON SHARDS → PARQUET</text>
+          
+          <rect x="518" y="66" width="160" height="12" rx="3" fill="#161F28" stroke="#243240"/>
+          <rect x="518" y="66" width="116" height="12" rx="3" fill="#2DD4BF" opacity="0.82" class="lane lane-0"/>
+        
+          <rect x="518" y="90" width="160" height="12" rx="3" fill="#161F28" stroke="#243240"/>
+          <rect x="518" y="90" width="134" height="12" rx="3" fill="#F59E0B" opacity="0.82" class="lane lane-1"/>
+        
+          <rect x="518" y="114" width="160" height="12" rx="3" fill="#161F28" stroke="#243240"/>
+          <rect x="518" y="114" width="102" height="12" rx="3" fill="#2DD4BF" opacity="0.82" class="lane lane-2"/>
+        
+          <rect x="518" y="138" width="160" height="12" rx="3" fill="#161F28" stroke="#243240"/>
+          <rect x="518" y="138" width="128" height="12" rx="3" fill="#F59E0B" opacity="0.82" class="lane lane-3"/>
+        
+          <rect x="518" y="162" width="160" height="12" rx="3" fill="#161F28" stroke="#243240"/>
+          <rect x="518" y="162" width="120" height="12" rx="3" fill="#2DD4BF" opacity="0.82" class="lane lane-4"/>
+        
+          <!-- Output parquet blocks -->
+          <rect x="706" y="66" width="90" height="108" rx="6" fill="#161F28" stroke="#2DD4BF" stroke-width="1.5"/>
+          <text x="751" y="96" fill="#F1F5F9" font-size="11" font-weight="700" text-anchor="middle">Parquet</text>
+          <text x="751" y="116" fill="#2DD4BF" font-size="17" font-weight="700" text-anchor="middle" class="mono">0.736s</text>
+          <text x="751" y="136" fill="#94A3B8" font-size="9" text-anchor="middle" class="mono">1M events</text>
+          <text x="751" y="156" fill="#94A3B8" font-size="8.5" text-anchor="middle" class="mono">8 write shards</text>
+          <text x="518" y="202" fill="#94A3B8" font-size="9" class="mono">mimalloc · memchr · Apache Arrow 53</text>
+        
+  
+</svg>

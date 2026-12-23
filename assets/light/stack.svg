@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 312" width="840" height="312" role="img" aria-labelledby="t d">
+  <title id="t">Engineering Stack</title>
+  <desc id="d">Robotics &amp; Edge: ROS 2 Jazzy, Nav2, SLAM Toolbox, Webots, YOLO11n ONNX, SolidWorks. Agents &amp; RAG: Qwen 2.5 (Ollama), Gemini &amp; Claude APIs, BM25 + FAISS, RRF Fusion, Tool Calling, Grammar JSON. ML &amp; Evaluation: PyTorch, scikit-learn, MLE / Statistics, Chronological Splits, Error Analysis, pandas / NumPy. Systems &amp; Data: Rust, Rayon &amp; mmap, Apache Arrow, Parquet, SQLite, Docker. Shipping &amp; Web: Python, TypeScript, React, GitHub Actions, Playwright, Linux / WSL</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    
+  </style>
+  
+    <rect x="0.5" y="0.5" width="839" height="311" rx="14" fill="#F4F2EC" stroke="#D6D0C4"/>
+    <text x="34" y="44" fill="#18181B" font-size="20" font-weight="700" letter-spacing="-0.015em">Systems &amp; Engineering Stack</text>
+    <text x="806" y="44" fill="#57534E" font-size="11" text-anchor="end" class="mono">USED IN PUBLIC REPOS</text>
+    
+      <g>
+        <line x1="34" y1="106" x2="806" y2="106" stroke="#D6D0C4" stroke-width="0.9"/>
+        <text x="34" y="90" fill="#0F766E" font-size="12" font-weight="600" class="mono">Robotics &amp; Edge</text>
+        <text x="210" y="90" fill="#18181B" font-size="13.5" font-weight="500">ROS 2 Jazzy   ·   Nav2   ·   SLAM Toolbox   ·   Webots   ·   YOLO11n ONNX   ·   SolidWorks</text>
+      </g>
+    
+      <g>
+        <line x1="34" y1="152" x2="806" y2="152" stroke="#D6D0C4" stroke-width="0.9"/>
+        <text x="34" y="136" fill="#0F766E" font-size="12" font-weight="600" class="mono">Agents &amp; RAG</text>
+        <text x="210" y="136" fill="#18181B" font-size="13.5" font-weight="500">Qwen 2.5 (Ollama)   ·   Gemini &amp; Claude APIs   ·   BM25 + FAISS   ·   RRF Fusion   ·   Tool Calling   ·   Grammar JSON</text>
+      </g>
+    
+      <g>
+        <line x1="34" y1="198" x2="806" y2="198" stroke="#D6D0C4" stroke-width="0.9"/>
+        <text x="34" y="182" fill="#0F766E" font-size="12" font-weight="600" class="mono">ML &amp; Evaluation</text>
+        <text x="210" y="182" fill="#18181B" font-size="13.5" font-weight="500">PyTorch   ·   scikit-learn   ·   MLE / Statistics   ·   Chronological Splits   ·   Error Analysis   ·   pandas / NumPy</text>
+      </g>
+    
+      <g>
+        <line x1="34" y1="244" x2="806" y2="244" stroke="#D6D0C4" stroke-width="0.9"/>
+        <text x="34" y="228" fill="#0F766E" font-size="12" font-weight="600" class="mono">Systems &amp; Data</text>
+        <text x="210" y="228" fill="#18181B" font-size="13.5" font-weight="500">Rust   ·   Rayon &amp; mmap   ·   Apache Arrow   ·   Parquet   ·   SQLite   ·   Docker</text>
+      </g>
+    
+      <g>
+        <line x1="34" y1="290" x2="806" y2="290" stroke="#D6D0C4" stroke-width="0.9"/>
+        <text x="34" y="274" fill="#0F766E" font-size="12" font-weight="600" class="mono">Shipping &amp; Web</text>
+        <text x="210" y="274" fill="#18181B" font-size="13.5" font-weight="500">Python   ·   TypeScript   ·   React   ·   GitHub Actions   ·   Playwright   ·   Linux / WSL</text>
+      </g>
+    
+  
+</svg>

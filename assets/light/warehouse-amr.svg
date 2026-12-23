@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="t d">
+  <title id="t">Warehouse AMR Fleet</title>
+  <desc id="d">Three-robot autonomous fleet with on-device vision and verified LLM planning. mAP50 0.925 · 59–65% shorter routes</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    
+          @keyframes dashA { from { stroke-dashoffset: 180; } to { stroke-dashoffset: 0; } }
+          @keyframes boxLock { 0%,100%{opacity:0.45} 50%{opacity:1} }
+          .trail1 { stroke-dasharray: 5 5; animation: dashA 6s linear infinite; }
+          .trail2 { stroke-dasharray: 4 6; animation: dashA 8s linear infinite reverse; }
+          .det-box { animation: boxLock 3s ease-in-out infinite; }
+        
+  </style>
+  
+    <rect x="0.5" y="0.5" width="839" height="239" rx="14" fill="#F4F2EC" stroke="#D6D0C4"/>
+    <text x="34" y="44" fill="#0F766E" font-size="11" font-weight="600" class="mono">v1.1.0 · ROS 2 · YOLO11n · Qwen 3B</text>
+    <text x="34" y="78" fill="#18181B" font-size="26" font-weight="700" letter-spacing="-0.02em">Warehouse AMR Fleet</text>
+    <text x="34" y="108" fill="#57534E" font-size="14">Three-robot autonomous fleet with on-device</text>
+    <text x="34" y="129" fill="#57534E" font-size="14">vision</text>
+    <line x1="34" y1="184" x2="458" y2="184" stroke="#D6D0C4" stroke-width="1"/>
+    <text x="34" y="208" fill="#18181B" font-size="12" font-weight="600" class="mono">mAP50 0.925 · 59–65% shorter routes</text>
+    <text x="458" y="208" fill="#57534E" font-size="11" text-anchor="end" class="mono">Python</text>
+    
+          <rect x="492" y="20" width="328" height="200" rx="10" fill="#EAE6DC" stroke="#D6D0C4"/>
+          <!-- Racks -->
+          <rect x="514" y="42" width="66" height="28" rx="4" fill="#FFFFFF" stroke="#D6D0C4"/>
+          <rect x="606" y="42" width="66" height="28" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1.4" class="det-box"/>
+          <rect x="698" y="42" width="66" height="28" rx="4" fill="#FFFFFF" stroke="#D6D0C4"/>
+          <text x="639" y="60" fill="#B45309" font-size="9" text-anchor="middle" class="mono">YOLO 0.925</text>
+          <!-- 3 Robot Trails -->
+          <path d="M524 176 L524 102 L639 102 L639 74" fill="none" stroke="#0F766E" stroke-width="2" class="trail1"/>
+          <path d="M744 176 L744 126 L546 126 L546 74" fill="none" stroke="#57534E" stroke-width="1.6" class="trail2" opacity="0.8"/>
+          <path d="M622 176 L622 148 L731 148 L731 74" fill="none" stroke="#B45309" stroke-width="1.6" class="trail1" opacity="0.8"/>
+          <!-- Robots -->
+          <rect x="512" y="164" width="24" height="18" rx="4" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8"/>
+          <rect x="610" y="164" width="24" height="18" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+          <rect x="732" y="164" width="24" height="18" rx="4" fill="#FFFFFF" stroke="#57534E" stroke-width="1.5"/>
+          <text x="524" y="198" fill="#0F766E" font-size="9.5" text-anchor="middle" class="mono">amr1</text>
+          <text x="622" y="198" fill="#B45309" font-size="9.5" text-anchor="middle" class="mono">amr2</text>
+          <text x="744" y="198" fill="#57534E" font-size="9.5" text-anchor="middle" class="mono">amr3</text>
+          <text x="512" y="210" fill="#57534E" font-size="8.5" class="mono"></text>
+          <text x="802" y="206" fill="#57534E" font-size="9" text-anchor="end" class="mono">2.5 GB RAM</text>
+        
+  
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="t d">
+  <title id="t">Invoice-to-Capture Reconciliation</title>
+  <desc id="d">Board-facing H1 2026 revenue bridge separating uncollected cash from timing lag. ₹26.828 Cr billed · ₹1.947 Cr open</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    
+  </style>
+  
+    <rect x="0.5" y="0.5" width="839" height="239" rx="14" fill="#0E141B" stroke="#243240"/>
+    <text x="34" y="44" fill="#2DD4BF" font-size="11" font-weight="600" class="mono">Finance Ops · 162,876 invoices</text>
+    <text x="34" y="78" fill="#F1F5F9" font-size="26" font-weight="700" letter-spacing="-0.02em">Invoice-to-Capture</text>
+    <text x="34" y="108" fill="#F1F5F9" font-size="26" font-weight="700" letter-spacing="-0.02em">Reconciliation</text>
+    <text x="34" y="132" fill="#94A3B8" font-size="14">Board-facing H1 2026 revenue bridge separating</text>
+    <text x="34" y="153" fill="#94A3B8" font-size="14">uncollected</text>
+    <line x1="34" y1="184" x2="458" y2="184" stroke="#243240" stroke-width="1"/>
+    <text x="34" y="208" fill="#F1F5F9" font-size="12" font-weight="600" class="mono">₹26.828 Cr billed · ₹1.947 Cr open</text>
+    <text x="458" y="208" fill="#94A3B8" font-size="11" text-anchor="end" class="mono">Python</text>
+    
+          <rect x="492" y="20" width="328" height="200" rx="10" fill="#141C24" stroke="#243240"/>
+          <text x="512" y="42" fill="#94A3B8" font-size="9" class="mono">H1 2026 INVOICE BRIDGE (₹ CR)</text>
+          <!-- Waterfall bars -->
+          <rect x="526" y="64" width="54" height="106" rx="4" fill="#2DD4BF" opacity="0.88"/>
+          <text x="553" y="58" fill="#2DD4BF" font-size="9.5" text-anchor="middle" class="mono">26.83</text>
+          <text x="553" y="186" fill="#94A3B8" font-size="8.5" text-anchor="middle">Billed</text>
+
+          <rect x="606" y="72" width="54" height="90" rx="4" fill="#94A3B8" opacity="0.45"/>
+          <text x="633" y="66" fill="#94A3B8" font-size="9.5" text-anchor="middle" class="mono">−24.88</text>
+          <text x="633" y="186" fill="#94A3B8" font-size="8.5" text-anchor="middle">Matched</text>
+
+          <rect x="686" y="138" width="54" height="32" rx="4" fill="#F59E0B"/>
+          <text x="713" y="132" fill="#F59E0B" font-size="9.5" text-anchor="middle" class="mono">1.95</text>
+          <text x="713" y="186" fill="#94A3B8" font-size="8.5" text-anchor="middle">Open</text>
+
+          <rect x="756" y="156" width="40" height="14" rx="3" fill="#161F28" stroke="#F59E0B" stroke-width="1.2"/>
+          <text x="776" y="150" fill="#94A3B8" font-size="8.5" text-anchor="middle" class="mono">0.27</text>
+          <text x="776" y="186" fill="#94A3B8" font-size="8.5" text-anchor="middle">Unm.</text>
+          <text x="512" y="206" fill="#94A3B8" font-size="9" class="mono">5% actual growth vs 18% plan · June 54.1%</text>
+        
+  
+</svg>

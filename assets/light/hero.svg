@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" width="840" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Rishabh Kothari</title>
+  <desc id="d">Mechatronics engineer building verifiable AI agents, ML &amp; data systems. Autonomous warehouse robot scanning racks with LiDAR and routing through a verified agent graph.</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    
+    @keyframes sweep {
+      0%, 100% { transform: rotate(-22deg); opacity: 0.22; }
+      50% { transform: rotate(22deg); opacity: 0.42; }
+    }
+    @keyframes pathFlow {
+      from { stroke-dashoffset: 240; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes botMove {
+      0%, 100% { transform: translate(0px, 0px); }
+      35% { transform: translate(92px, -46px); }
+      68% { transform: translate(158px, -14px); }
+    }
+    @keyframes ping {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    .lidar-fan { transform-origin: 540px 268px; animation: sweep 4.2s ease-in-out infinite; }
+    .nav-path { stroke-dasharray: 7 7; animation: pathFlow 8s linear infinite; }
+    .amr-unit { animation: botMove 9s ease-in-out infinite; }
+    .node-a { animation: ping 2.6s ease-in-out infinite; }
+    .node-b { animation: ping 2.6s ease-in-out 0.8s infinite; }
+    .node-c { animation: ping 2.6s ease-in-out 1.6s infinite; }
+  
+  </style>
+  
+    <rect x="0.5" y="0.5" width="839" height="359" rx="14" fill="#F4F2EC" stroke="#D6D0C4"/>
+    <defs>
+      <clipPath id="hero-right">
+        <rect x="438" y="24" width="378" height="312" rx="10"/>
+      </clipPath>
+      <linearGradient id="lidar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#0F766E" stop-opacity="0.34"/>
+        <stop offset="100%" stop-color="#0F766E" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Right-side autonomous SLAM & Agent schematic -->
+    <rect x="438" y="24" width="378" height="312" rx="10" fill="#EAE6DC" stroke="#D6D0C4"/>
+    <g clip-path="url(#hero-right)">
+      <line x1="460" y1="110" x2="340" y2="170" stroke="#E5DFD2" stroke-width="1"/><line x1="492" y1="126" x2="372" y2="186" stroke="#E5DFD2" stroke-width="1"/><line x1="524" y1="142" x2="404" y2="202" stroke="#E5DFD2" stroke-width="1"/><line x1="556" y1="158" x2="436" y2="218" stroke="#E5DFD2" stroke-width="1"/><line x1="588" y1="174" x2="468" y2="234" stroke="#E5DFD2" stroke-width="1"/><line x1="620" y1="190" x2="500" y2="250" stroke="#E5DFD2" stroke-width="1"/><line x1="652" y1="206" x2="532" y2="266" stroke="#E5DFD2" stroke-width="1"/><line x1="684" y1="222" x2="564" y2="282" stroke="#E5DFD2" stroke-width="1"/><line x1="716" y1="238" x2="596" y2="298" stroke="#E5DFD2" stroke-width="1"/><line x1="440" y1="60" x2="440" y2="335" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="478" y1="60" x2="478" y2="335" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="516" y1="60" x2="516" y2="335" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="554" y1="60" x2="554" y2="335" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="592" y1="60" x2="592" y2="335" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="630" y1="60" x2="630" y2="335" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="668" y1="60" x2="668" y2="335" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="706" y1="60" x2="706" y2="335" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="744" y1="60" x2="744" y2="335" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="440" y1="78" x2="795" y2="78" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="440" y1="120" x2="795" y2="120" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="440" y1="162" x2="795" y2="162" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="440" y1="204" x2="795" y2="204" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="440" y1="246" x2="795" y2="246" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="440" y1="288" x2="795" y2="288" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/><line x1="440" y1="330" x2="795" y2="330" stroke="#E5DFD2" stroke-width="0.7" opacity="0.55"/>
+
+      <!-- Shelf racks -->
+      
+    <g>
+      <rect x="470" y="74" width="84" height="46" rx="5" fill="#FFFFFF" stroke="#D6D0C4" stroke-width="1"/>
+      <line x1="478" y1="87" x2="546" y2="87" stroke="#D6D0C4" stroke-width="1"/>
+      <line x1="478" y1="98" x2="532" y2="98" stroke="#E5DFD2" stroke-width="2" stroke-linecap="round"/>
+      <text x="478" y="112" fill="#57534E" font-size="9.5" class="mono">RACK A1</text>
+    </g>
+  
+      
+    <g>
+      <rect x="584" y="52" width="90" height="46" rx="5" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+      <line x1="592" y1="65" x2="666" y2="65" stroke="#D6D0C4" stroke-width="1"/>
+      <line x1="592" y1="76" x2="652" y2="76" stroke="#B45309" stroke-width="2" stroke-linecap="round"/>
+      <text x="592" y="90" fill="#B45309" font-size="9.5" class="mono">RACK B2</text>
+    </g>
+  
+      
+    <g>
+      <rect x="706" y="86" width="84" height="46" rx="5" fill="#FFFFFF" stroke="#D6D0C4" stroke-width="1"/>
+      <line x1="714" y1="99" x2="782" y2="99" stroke="#D6D0C4" stroke-width="1"/>
+      <line x1="714" y1="110" x2="768" y2="110" stroke="#E5DFD2" stroke-width="2" stroke-linecap="round"/>
+      <text x="714" y="124" fill="#57534E" font-size="9.5" class="mono">RACK C1</text>
+    </g>
+  
+      
+    <g>
+      <rect x="682" y="232" width="96" height="46" rx="5" fill="#FFFFFF" stroke="#D6D0C4" stroke-width="1"/>
+      <line x1="690" y1="245" x2="770" y2="245" stroke="#D6D0C4" stroke-width="1"/>
+      <line x1="690" y1="256" x2="756" y2="256" stroke="#E5DFD2" stroke-width="2" stroke-linecap="round"/>
+      <text x="690" y="270" fill="#57534E" font-size="9.5" class="mono">PACK-01</text>
+    </g>
+  
+
+      <!-- Nav2 planned path -->
+      <path d="M518 274 C 542 224, 578 214, 610 184 S 666 156, 704 176 S 718 210, 728 232"
+            fill="none" stroke="#0F766E" stroke-width="2" class="nav-path" opacity="0.88"/>
+      <path d="M518 274 L 610 228 L 676 192 L 728 196"
+            fill="none" stroke="#57534E" stroke-width="1" stroke-dasharray="3 5" opacity="0.45"/>
+
+      <!-- LiDAR scan sweep originating near amr1 -->
+      <g class="lidar-fan">
+        <path d="M540 268 L 678 206 A 150 150 0 0 1 686 308 Z" fill="url(#lidar-grad)"/>
+        <line x1="540" y1="268" x2="682" y2="256" stroke="#0F766E" stroke-width="1" opacity="0.6"/>
+      </g>
+
+      <!-- Agent verification graph (top-right corner of schematic) -->
+      <g stroke="#D6D0C4" stroke-width="1.2">
+        <line x1="528" y1="120" x2="604" y2="148"/>
+        <line x1="628" y1="98" x2="604" y2="148"/>
+        <line x1="604" y1="148" x2="706" y2="132"/>
+      </g>
+      <circle cx="528" cy="120" r="4.5" fill="#0F766E" class="node-a"/>
+      <circle cx="628" cy="98" r="5" fill="#B45309" class="node-b"/>
+      <circle cx="604" cy="148" r="6" fill="#EAE6DC" stroke="#0F766E" stroke-width="2"/>
+      <circle cx="706" cy="132" r="4.5" fill="#0F766E" class="node-c"/>
+
+      <!-- Moving AMR unit -->
+      <g class="amr-unit">
+        <rect x="498" y="252" width="44" height="32" rx="7" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+        <rect x="506" y="260" width="18" height="16" rx="3" fill="#0F766E" opacity="0.22"/>
+        <circle cx="532" cy="268" r="3.5" fill="#B45309"/>
+        <rect x="502" y="248" width="12" height="4" rx="1.5" fill="#57534E"/>
+        <rect x="524" y="248" width="12" height="4" rx="1.5" fill="#57534E"/>
+        <rect x="502" y="284" width="12" height="4" rx="1.5" fill="#57534E"/>
+        <rect x="524" y="284" width="12" height="4" rx="1.5" fill="#57534E"/>
+      </g>
+
+      <!-- Clean coordinate markers -->
+      <text x="456" y="46" fill="#57534E" font-size="10" class="mono">SLAM MAP · 3-AMR FLEET</text>
+      <text x="456" y="318" fill="#0F766E" font-size="10" class="mono">INTENT → VERIFY → PLAN</text>
+      <text x="720" y="318" fill="#57534E" font-size="10" class="mono" text-anchor="end">mAP50 0.925</text>
+    </g>
+
+    <!-- Left-side crisp editorial identity -->
+    <text x="44" y="76" fill="#0F766E" font-size="12" font-weight="600" letter-spacing="0.06em" class="mono">JAIPUR · INDIA</text>
+    <text x="44" y="138" fill="#18181B" font-size="46" font-weight="700" letter-spacing="-0.03em">Rishabh</text>
+    <text x="44" y="186" fill="#18181B" font-size="46" font-weight="700" letter-spacing="-0.03em">Kothari</text>
+
+    <text x="44" y="226" fill="#57534E" font-size="16" font-weight="400">Mechatronics engineer building</text>
+    <text x="44" y="250" fill="#57534E" font-size="16" font-weight="400">verifiable AI agents, ML &amp; data</text>
+    <text x="44" y="274" fill="#57534E" font-size="16" font-weight="400">systems.</text>
+
+    <line x1="44" y1="302" x2="402" y2="302" stroke="#D6D0C4" stroke-width="1"/>
+    <text x="44" y="326" fill="#57534E" font-size="11.5" class="mono">IIT Gandhinagar · Patent IN 202611122327 A</text>
+  
+</svg>

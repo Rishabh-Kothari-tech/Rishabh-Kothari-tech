@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="t d">
+  <title id="t">MarketLane Service Recovery</title>
+  <desc id="d">Predicts next-month repeat orders so a 900-call team spends budget where it counts. ROC-AUC 0.654 vs 0.571 · +41% value</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    
+          @keyframes drawCurve { from { stroke-dashoffset: 320; } to { stroke-dashoffset: 0; } }
+          .roc-line { stroke-dasharray: 320; animation: drawCurve 3.4s ease-out infinite alternate; }
+        
+  </style>
+  
+    <rect x="0.5" y="0.5" width="839" height="239" rx="14" fill="#F4F2EC" stroke="#D6D0C4"/>
+    <text x="34" y="44" fill="#0F766E" font-size="11" font-weight="600" class="mono">79,470 rows · Leakage-safe MLE</text>
+    <text x="34" y="78" fill="#18181B" font-size="26" font-weight="700" letter-spacing="-0.02em">MarketLane Service</text>
+    <text x="34" y="108" fill="#18181B" font-size="26" font-weight="700" letter-spacing="-0.02em">Recovery</text>
+    <text x="34" y="132" fill="#57534E" font-size="14">Predicts next-month repeat orders so a 900-call</text>
+    <text x="34" y="153" fill="#57534E" font-size="14">team</text>
+    <line x1="34" y1="184" x2="458" y2="184" stroke="#D6D0C4" stroke-width="1"/>
+    <text x="34" y="208" fill="#18181B" font-size="12" font-weight="600" class="mono">ROC-AUC 0.654 vs 0.571 · +41% value</text>
+    <text x="458" y="208" fill="#57534E" font-size="11" text-anchor="end" class="mono">Jupyter Notebook</text>
+    
+          <rect x="492" y="20" width="328" height="200" rx="10" fill="#EAE6DC" stroke="#D6D0C4"/>
+          <!-- Axes -->
+          <line x1="524" y1="180" x2="710" y2="180" stroke="#D6D0C4" stroke-width="1.2"/>
+          <line x1="524" y1="46" x2="524" y2="180" stroke="#D6D0C4" stroke-width="1.2"/>
+          <!-- Diagonal random -->
+          <line x1="524" y1="180" x2="704" y2="52" stroke="#57534E" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+          <!-- Baseline curve -->
+          <path d="M524 180 Q 608 134, 704 52" fill="none" stroke="#57534E" stroke-width="1.8" opacity="0.7"/>
+          <!-- MLE model curve -->
+          <path d="M524 180 C 562 114, 616 74, 704 52" fill="none" stroke="#0F766E" stroke-width="2.6" class="roc-line"/>
+          <!-- Bar comparison right -->
+          <rect x="734" y="102" width="24" height="78" rx="3" fill="#57534E" opacity="0.4"/>
+          <rect x="768" y="68" width="24" height="112" rx="3" fill="#0F766E"/>
+          <text x="746" y="96" fill="#57534E" font-size="8.5" text-anchor="middle" class="mono">2.97</text>
+          <text x="780" y="62" fill="#0F766E" font-size="8.5" text-anchor="middle" class="mono">4.19</text>
+          <text x="763" y="198" fill="#57534E" font-size="8.5" text-anchor="middle" class="mono">₹ Cr covered</text>
+          <text x="524" y="38" fill="#57534E" font-size="9" class="mono">HOLDOUT ROC · OCT–DEC 2025</text>
+          <text x="524" y="198" fill="#0F766E" font-size="9" class="mono">AUC 0.654 vs 0.571</text>
+        
+  
+</svg>

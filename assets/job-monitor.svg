@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="t d">
+  <title id="t">AI/ML Job Monitor</title>
+  <desc id="d">Hybrid cloud + home-IP scraper scoring AI/ML roles and sending Telegram alerts. 5 sources · every 2h · score ≥ 70</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    
+          @keyframes gatePulse { 0%,100%{opacity:0.6} 50%{opacity:1} }
+          .tg-box { animation: gatePulse 2.8s ease-in-out infinite; }
+        
+  </style>
+  
+    <rect x="0.5" y="0.5" width="839" height="239" rx="14" fill="#0E141B" stroke="#243240"/>
+    <text x="34" y="44" fill="#2DD4BF" font-size="11" font-weight="600" class="mono">GitHub Actions · Playwright · SQLite</text>
+    <text x="34" y="78" fill="#F1F5F9" font-size="26" font-weight="700" letter-spacing="-0.02em">AI/ML Job Monitor</text>
+    <text x="34" y="108" fill="#94A3B8" font-size="14">Hybrid cloud + home-IP scraper scoring AI/ML</text>
+    <text x="34" y="129" fill="#94A3B8" font-size="14">roles</text>
+    <line x1="34" y1="184" x2="458" y2="184" stroke="#243240" stroke-width="1"/>
+    <text x="34" y="208" fill="#F1F5F9" font-size="12" font-weight="600" class="mono">5 sources · every 2h · score ≥ 70</text>
+    <text x="458" y="208" fill="#94A3B8" font-size="11" text-anchor="end" class="mono">Python</text>
+    
+          <rect x="492" y="20" width="328" height="200" rx="10" fill="#141C24" stroke="#243240"/>
+          <text x="512" y="40" fill="#94A3B8" font-size="9" class="mono">CRON 0 */2 * * * · ORPHAN STATE BRANCH</text>
+          
+          <rect x="512" y="52" width="112" height="20" rx="4" fill="#161F28" stroke="#243240"/>
+          <text x="520" y="65.5" fill="#F1F5F9" font-size="9.5" class="mono">Greenhouse</text>
+          <path d="M624 62 C 654 62, 652 118, 678 118" fill="none" stroke="#243240" stroke-width="1.2"/>
+        
+          <rect x="512" y="80" width="112" height="20" rx="4" fill="#161F28" stroke="#243240"/>
+          <text x="520" y="93.5" fill="#F1F5F9" font-size="9.5" class="mono">Lever / Ashby</text>
+          <path d="M624 90 C 654 90, 652 118, 678 118" fill="none" stroke="#243240" stroke-width="1.2"/>
+        
+          <rect x="512" y="108" width="112" height="20" rx="4" fill="#161F28" stroke="#243240"/>
+          <text x="520" y="121.5" fill="#F1F5F9" font-size="9.5" class="mono">LinkedIn</text>
+          <path d="M624 118 C 654 118, 652 118, 678 118" fill="none" stroke="#243240" stroke-width="1.2"/>
+        
+          <rect x="512" y="136" width="112" height="20" rx="4" fill="#161F28" stroke="#243240"/>
+          <text x="520" y="149.5" fill="#F1F5F9" font-size="9.5" class="mono">Indeed</text>
+          <path d="M624 146 C 654 146, 652 118, 678 118" fill="none" stroke="#243240" stroke-width="1.2"/>
+        
+          <rect x="512" y="164" width="112" height="20" rx="4" fill="#161F28" stroke="#F59E0B"/>
+          <text x="520" y="177.5" fill="#F59E0B" font-size="9.5" class="mono">Naukri (PC)</text>
+          <path d="M624 174 C 654 174, 652 118, 678 118" fill="none" stroke="#F59E0B" stroke-width="1.2"/>
+        
+          <rect x="678" y="92" width="60" height="52" rx="6" fill="#134E4A" stroke="#2DD4BF" stroke-width="1.5"/>
+          <text x="708" y="114" fill="#2DD4BF" font-size="11" font-weight="700" text-anchor="middle" class="mono">≥ 70</text>
+          <text x="708" y="130" fill="#94A3B8" font-size="8.5" text-anchor="middle">dedupe</text>
+          <line x1="738" y1="118" x2="758" y2="118" stroke="#2DD4BF" stroke-width="1.8"/>
+          <rect x="758" y="96" width="44" height="44" rx="8" fill="#161F28" stroke="#F59E0B" stroke-width="1.5" class="tg-box"/>
+          <path d="M770 118 l19 -7 l-6 15 l-4 -5 z" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-linejoin="round"/>
+          <text x="802" y="202" fill="#94A3B8" font-size="9" text-anchor="end" class="mono">Telegram alerts only</text>
+        
+  
+</svg>
